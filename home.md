@@ -14,6 +14,8 @@
 - [🐽적금 통장 컬럼  - 잔액](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/적금-통장-컬럼---잔액)
 ---
 ##### [🎫Meeting Log](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/%F0%9F%8E%ABMeeting-Log)
+###### 😚 1주차 : 2022.01.08-2022.01.14  
+> 아이디어 회의 진행  
 ###### 😊 2주차 : 2022.01.15-2022.01.21   
 [1월 17일 회의록](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/1월-17일-회의)  
 [1월 18일 회의록](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/1월-18일-회의)  
