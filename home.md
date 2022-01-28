@@ -11,6 +11,7 @@
 
 ---
 ###### [🚨Issues](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/%F0%9F%9A%A8Issues)
+- [🐽단추 잔액 컬럼](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/자녀-회원에-단추-잔액이-있어야-하는가)
 - [🐽적금 통장 컬럼  - 잔액](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/적금-통장-컬럼---잔액)
 ---
 ##### [🎫Meeting Log](https://lab.ssafy.com/s06-webmobile2-sub2/S06P12B205/-/wikis/%F0%9F%8E%ABMeeting-Log)
